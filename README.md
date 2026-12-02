@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=26&pause=1000&color=F5F5F5&background=0A0A0A&center=true&vcenter=true&width=600&lines=Hi+there%2C+I'm+Prince+%E2%80%94+aka+Zonic;Systems+%26+automation+programmer;Learning+cybersecurity%2C+one+layer+at+a+time;Welcome+to+my+profile!" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=26&pause=1000&color=F5F5F5&background=0A0A0A&center=true&vcenter=true&width=600&lines=Hi+there%2C+I'm+Prince+%E2%80%94+aka+Zonic;Systems+%26+automation+programmer;Learning+CEH%2C+one+layer+at+a+time;Welcome+to+my+profile!" alt="Typing SVG" />
 </h1>
 
 <p align="center">
